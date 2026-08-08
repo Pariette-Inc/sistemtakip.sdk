@@ -1,7 +1,7 @@
 export type LogLevel = 'info' | 'warn' | 'error' | 'critical' | 'confirm' | 'debug'
 
 export interface SistemTakipConfig {
-  /** Incoming Webhook API anahtarı (wh_in_...) */
+  /** SDK API anahtarı (st_...) — panelde SDK Keys bölümünden alınır */
   apiKey: string
   /** Ortam seçimi. Varsayılan: 'production' */
   mode?: 'production' | 'test'

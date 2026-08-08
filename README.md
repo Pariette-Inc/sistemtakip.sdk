@@ -114,7 +114,7 @@ await st.send({
 
 ```typescript
 const st = new SistemTakip({
-  apiKey: 'st_xxxxx',      // Required — incoming webhook API key
+  apiKey: 'st_xxxxx',      // Required — SDK API key (dashboard → SDK Keys)
   mode: 'production',         // Optional — 'production' (default) or 'test'
   timeout: 10000,             // Optional — request timeout in ms (default: 10000)
 })
