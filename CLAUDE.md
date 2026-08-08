@@ -7,15 +7,15 @@
 
 `@sistemtakip/sdk`, geliştiricilerin kendi projelerinden SistemTakip'e log ve bildirim göndermesini sağlayan TypeScript SDK'dır.
 
-Temel endpoint: `POST /trigger/notify/{api_key}` (IncomingWebhook trigger)
+Temel endpoint: `POST /sdk/log/{api_key}` (SDK log trigger — `st_` önekli SDK anahtarı)
 
 ## Dokümantasyon Kuralı (ZORUNLU)
 
 Bu projede yapılan her geliştirme (yeni metod, parametre değişikliği, davranış değişikliği) aşağıdaki dosyalarda da güncellenmelidir:
 
 1. **`sistemtakip.sdk/README.md`** — SDK'nın resmi dokümantasyonu.
-2. **`sistemtakip.web/public/docs/tr/sdk.md`** — Türkçe döküman.
-3. **`sistemtakip.web/public/docs/en/sdk.md`** — İngilizce döküman.
+2. **`sistemtakip.web/public/docs/tr/sdk-node.md`** — Türkçe döküman.
+3. **`sistemtakip.web/public/docs/en/sdk-node.md`** — İngilizce döküman.
 
 ### Akış
 ```
@@ -35,7 +35,7 @@ SDK'da geliştirme yap
 ## Yapılmaması Gerekenler
 
 - Auth token veya Sanctum token SDK'da OLMAYACAK (trigger endpoint public'tir)
-- Incoming Webhook CRUD işlemleri SDK'da OLMAYACAK (dashboard üzerinden yapılır)
+- SDK anahtarı CRUD işlemleri SDK'da OLMAYACAK (dashboard üzerinden yapılır)
 - apiKey dışında kullanıcı kimlik doğrulaması OLMAYACAK
 
 ## Build & Publish
